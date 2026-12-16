@@ -1,0 +1,4 @@
+# Copy to docker.yaml. Without this (and the socket mount in compose),
+# container cards show ERROR badges instead of RUNNING/HEALTHY.
+my-docker:
+  socket: /var/run/docker.sock

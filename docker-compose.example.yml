@@ -1,0 +1,17 @@
+# Copy to docker-compose.yml and adjust the config path.
+# All three mounts matter: config, Docker socket (status badges),
+# and icons (local icons referenced as /icons/name.png).
+services:
+  homepage:
+    image: ghcr.io/gethomepage/homepage:latest
+    container_name: homepage
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      # Restrict this to your own hostnames if you can; * is the lazy option.
+      HOMEPAGE_ALLOWED_HOSTS: "*"
+    volumes:
+      - ./config:/app/config
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ./config/icons:/app/public/icons

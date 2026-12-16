@@ -1,0 +1,13 @@
+# Copy to bookmarks.yaml. Mind the indentation — one bad indent here
+# can blank the whole dashboard. Ask us how we know.
+- Homelab:
+    - Homepage docs:
+        - abbr: HP
+          href: https://gethomepage.dev
+    - Docker Hub:
+        - abbr: DH
+          href: https://hub.docker.com
+- Reading:
+    - Hacker News:
+        - abbr: HN
+          href: https://news.ycombinator.com

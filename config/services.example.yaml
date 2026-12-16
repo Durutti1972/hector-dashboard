@@ -1,0 +1,99 @@
+# Copy to services.yaml and replace every example.com host with your own.
+# services.yaml is gitignored on purpose: the real one never gets published.
+- Smart Home:
+    - Home Assistant:
+        icon: home-assistant.png
+        href: https://ha.example.com
+        description: Home automation
+        server: my-docker
+        container: homeassistant
+    - Matter Hub:
+        icon: home-assistant.png
+        href: https://matter.example.com
+        description: Matter bridge to Google Home
+        server: my-docker
+        container: matter-hub
+    - Mosquitto:
+        icon: mqtt.png
+        href: https://mqtt.example.com
+        description: MQTT broker
+        server: my-docker
+        container: mosquitto
+- Network & Security:
+    - Pi-hole:
+        icon: pi-hole.png
+        href: https://pihole.example.com
+        description: DNS and ad-blocking
+        server: my-docker
+        container: pihole
+    - Uptime Kuma:
+        icon: uptime-kuma.png
+        href: https://status.example.com
+        description: Is it dead, or is it just resting?
+        server: my-docker
+        container: uptime-kuma
+    - WireGuard:
+        icon: wireguard.png
+        href: https://vpn.example.com
+        description: VPN admin
+        server: my-docker
+        container: wg-easy
+    - Tailscale:
+        icon: tailscale.png
+        href: https://tailscale.example.com
+        description: Mesh VPN
+        server: my-docker
+        container: tailscale
+- Media:
+    - Music:
+        icon: navidrome.png
+        href: https://music.example.com
+        description: Music server
+        server: my-docker
+        container: navidrome
+    - Comics:
+        icon: komga.png
+        href: https://comics.example.com
+        description: Comic server
+        server: my-docker
+        container: komga
+    - Photos:
+        icon: immich.png
+        href: https://photos.example.com
+        description: Photo backup
+        server: my-docker
+        container: immich
+    - Books:
+        icon: calibre-web.png
+        href: https://books.example.com
+        description: Ebook library
+        server: my-docker
+        container: calibre-web
+    - Downloads:
+        icon: qbittorrent.png
+        href: https://downloads.example.com
+        description: Torrent client, LAN only
+        server: my-docker
+        container: qbittorrent
+    - Mylar:
+        icon: mylar.png
+        href: https://mylar.example.com
+        description: Comic tracking, alongside Komga
+        server: my-docker
+        container: mylar
+- Server:
+    - Portainer:
+        icon: portainer.png
+        href: https://portainer.example.com
+        description: Containers
+        server: my-docker
+        container: portainer
+    - Cockpit:
+        icon: cockpit.png
+        href: https://cockpit.example.com
+        description: Host admin
+- Health:
+    - Status:
+        icon: uptime-kuma.png
+        href: https://status.example.com
+        description: Backups, routers, hardware, issues

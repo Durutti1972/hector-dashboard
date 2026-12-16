@@ -1,0 +1,11 @@
+# Real config stays local. Only *.example.yaml gets published.
+config/services.yaml
+config/widgets.yaml
+config/bookmarks.yaml
+config/docker.yaml
+docker-compose.yml
+.env
+*.env
+# Personal images
+config/images/
+config/icons/torc.png

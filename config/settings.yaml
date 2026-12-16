@@ -1,0 +1,25 @@
+title: Hector
+theme: dark
+color: slate
+headerStyle: boxedWidgets
+layout:
+  Smart Home:
+    tab: Home
+    style: row
+    columns: 3
+  Network & Security:
+    tab: Home
+    style: row
+    columns: 3
+  Media:
+    tab: Media
+    style: row
+    columns: 3
+  Server:
+    tab: System
+    style: row
+    columns: 4
+  Health:
+    tab: Health
+    style: row
+    columns: 3

@@ -1,0 +1,22 @@
+# Copy to widgets.yaml. Set your own latitude/longitude and timezone.
+# widgets.yaml is gitignored: widget API keys live there, not in public.
+- resources:
+    cpu: true
+    memory: true
+    disk: /
+- openmeteo:
+    label: Example
+    latitude: 54.60
+    longitude: -5.93
+    timezone: Europe/London
+    units: metric
+    cache: 5
+- datetime:
+    text_size: xl
+    format:
+      dateStyle: long
+      timeStyle: short
+      hour12: false
+- search:
+    provider: duckduckgo
+    target: _blank

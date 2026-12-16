@@ -1,0 +1,6 @@
+
+/* Torc glass */
+.service-card, .bookmark a { border-radius: 16px !important; backdrop-filter: blur(8px); background: rgba(255,255,255,.06) !important; border: 1px solid rgba(255,255,255,.12) !important; transition: transform .15s ease, border-color .15s ease; }
+.service-card:hover, .bookmark a:hover { transform: translateY(-2px); border-color: rgba(244,114,182,.55) !important; }
+h2 { letter-spacing: .04em; text-transform: uppercase; font-size: .85rem !important; opacity: .85; }
+img { border-radius: 10px; }
