@@ -15,3 +15,15 @@ services:
       - ./config:/app/config
       - /var/run/docker.sock:/var/run/docker.sock:ro
       - ./config/icons:/app/public/icons
+  # Optional web terminal (ttyd + SSH). LAN/VPN ONLY: anyone who can
+  # reach this port gets an SSH login prompt for the host below.
+  # Never port-forward it. Replace user@host.example.com with your own.
+  terminal:
+    image: alpine:latest
+    container_name: terminal
+    restart: unless-stopped
+    ports:
+      - "7681:7681"
+    command: >
+      sh -c "apk add --no-cache ttyd openssh-client &&
+      ttyd -p 7681 -W ssh user@host.example.com"

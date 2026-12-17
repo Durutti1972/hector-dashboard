@@ -21,7 +21,8 @@ the example versions. Real hostnames, IPs, keys and passwords never go in here
   in your browser), optional watermark, graffiti tag
 - `config/custom.css` — glass cards, hover lift, shouty little headings
 - `docker-compose.example.yml` — Homepage with the three mounts it needs:
-  config, Docker socket (read-only) and local icons
+  config, Docker socket (read-only) and local icons, plus an optional
+  ttyd web-terminal service (see below)
 
 ## Use it
 
@@ -33,6 +34,19 @@ the example versions. Real hostnames, IPs, keys and passwords never go in here
    No image, no watermark, nothing breaks.
 4. Hard-refresh the page after editing `custom.js` or `custom.css` —
    browsers cling to the old versions like a bad ex.
+
+## Optional: web terminal tile
+
+The compose example includes a `terminal` service: a tiny Alpine
+container that installs `ttyd` and `openssh-client`, then serves an SSH
+login to your host in the browser on port 7681. The example
+`services.example.yaml` embeds it as an iframe tile under Server.
+
+Swap `user@host.example.com` in the compose command and the tile's
+`href`/`src` for your own host. **LAN/VPN only, never port-forward:**
+anyone who can reach port 7681 gets an SSH login prompt. Some services
+refuse to be framed at all (`X-Frame-Options` / `frame-ancestors`) —
+ttyd doesn't, which is why this one works in a tile and a chat app won't.
 
 ## Notes from the real one
 

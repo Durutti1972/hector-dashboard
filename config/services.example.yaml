@@ -92,6 +92,16 @@
         icon: cockpit.png
         href: https://cockpit.example.com
         description: Host admin
+    - Terminal:
+        icon: terminal.png
+        href: http://host.example.com:7681
+        description: Web terminal (ttyd + SSH), LAN/VPN only
+        server: my-docker
+        container: terminal
+        widget:
+          type: iframe
+          src: http://host.example.com:7681
+          classes: h-96
 - Health:
     - Status:
         icon: uptime-kuma.png
